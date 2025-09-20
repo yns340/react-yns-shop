@@ -1,12 +1,40 @@
-# React + Vite
+# 🛒 React YNS Shop
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An e-commerce web application built with **React** during my frontend internship as a learning project.  
+The project was designed to simulate a real-world shopping experience and includes features like routing, API integration, state management, and responsive UI.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
+- **React Routing** – Multi-page navigation with dynamic routes and nested layouts (Outlet)  
+- **API Integration** – Fetching and displaying products dynamically  
+- **Tailwind CSS** – Responsive and modern UI design  
+- **Lucide Icons** – Clean and scalable icons  
+- **useContext** – Global state management for cart and user data  
+- **localStorage** – Persistent cart and user session storage  
 
-## Expanding the ESLint configuration
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🛠️ Tech Stack
+- React  
+- React Router  
+- Tailwind CSS  
+- Lucide React  
+- Context API  
+- localStorage  
+
+---
+
+## 📸 Screenshots
+<img width="1403" height="793" alt="Ekran Resmi 2025-09-20 21 41 50" src="https://github.com/user-attachments/assets/bcc4eb4e-99c3-4810-b74e-731cf2180c96" />
+<img width="1399" height="793" alt="Ekran Resmi 2025-09-20 21 42 05" src="https://github.com/user-attachments/assets/c8eea329-6ee2-4717-b984-d46d5b57044f" />
+<img width="1400" height="789" alt="Ekran Resmi 2025-09-20 21 41 26" src="https://github.com/user-attachments/assets/3fd8a738-41b2-4cab-bfc7-d0a1dd57c1b2" />
+
+---
+
+## 📂 Project Purpose
+This project was created as part of my **frontend internship** to practice React and modern frontend tools.  
+It aims to resemble a real-world e-commerce platform with product listing, cart management, and user-friendly UI.
+
+---
